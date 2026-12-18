@@ -17,7 +17,7 @@ import {
 import { FaInstagram, FaWhatsapp } from "react-icons/fa6";
 
 const whatsappUrl =
-  "https://wa.me/5543998421200?text=Ol%C3%A1%2C%20Yara.%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento%20psicol%C3%B3gico%20infantil.";
+  "https://wa.me/5543998156611?text=Ol%C3%A1%2C%20Yara.%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento%20psicol%C3%B3gico%20infantil.";
 
 const signs = [
   {
@@ -89,7 +89,7 @@ export default function Home() {
     jobTitle: "Psicóloga Infantil",
     description:
       "Psicóloga infantil em Londrina, com atuação voltada ao desenvolvimento emocional e comportamental de crianças e participação da família.",
-    telephone: "+55 43 99842-1200",
+    telephone: "+55 43 99815-6611",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Londrina",
